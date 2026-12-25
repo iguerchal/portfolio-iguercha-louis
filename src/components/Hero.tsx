@@ -78,7 +78,7 @@ const Hero = () => {
                 animate={{ opacity: 1 }}
                 transition={{ duration: 0.8, delay: 0.8 }}
               >
-                Développeur Web Freelance Full-Stack à Montpellier
+                Développeur Web Freelance Full-Stack
               </motion.span>
             </motion.h1>
 

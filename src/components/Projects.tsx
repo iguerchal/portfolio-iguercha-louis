@@ -10,23 +10,25 @@ import { ImageWithFallback } from './figma/ImageWithFallback';
 const Projects = () => {
   const projects = [
     {
-      id: 1,
-      title: 'Digital Creator',
-      category: 'Full-Stack',
-      description: 'Plateforme SaaS d\'automatisation marketing: création d\'avatars IA, création de produits digitaux et de vidéos de vente.',
+      id: 11,
+      title: 'Yemello, réponses aux commentaires par IA',
+      category: 'SaaS IA / CEO',
+      description: 'Plateforme SaaS : une IA lit, classe et répond aux commentaires Instagram, Facebook, YouTube et TikTok dans le style du créateur.',
       longDescription:
-        'Digital Creator est une plateforme SaaS complète dédiée à l\'automatisation marketing pour les infopreneurs et entrepreneurs. Elle permet de créer des produits digitaux, générer des avatars IA personnalisés, créer automatiquement des scripts marketing, ajouter des voix IA réalistes à vos avatars, produire des vidéos de vente professionnelles, et monter automatiquement le contenu généré. Intégration Stripe pour la monétisation, FirstPromoter pour les programmes d\'affiliation, et API HeyGen pour la génération d\'avatars. Solution clé-en-main pour automatiser la vente de produits digitaux via vidéos.',
-      tags: ['Next.js', 'TypeScript', 'Node.js', 'PostgreSQL', 'Prisma', 'Stripe', 'FirstPromoter'],
-      image: new URL('../img/digitalCreator_couverture.png', import.meta.url).toString(),
-      link: 'https://www.digitalcreator.app',
+        'Yemello est une plateforme SaaS qui permet aux créateurs de contenu de répondre à tous leurs commentaires sans y passer leurs journées. L\'IA lit chaque commentaire reçu sur Instagram, Facebook, YouTube et TikTok, le classe par intention (question, avis, objection, spam) et rédige une réponse dans le style du créateur, appris à partir de ses propres réponses. ' +
+        'Le créateur garde la main : il choisit ce qui part automatiquement, et les commentaires sensibles attendent sa validation. Un tableau de bord réunit l\'activité de tous ses comptes au même endroit. ' +
+        'Intégration Stripe pour la monétisation par abonnements. Une solution pensée pour garder le lien avec sa communauté, même quand le volume de commentaires explose.',
+      tags: ['Next.js', 'React', 'TypeScript', 'Prisma', 'PostgreSQL', 'OpenAI', 'Stripe', 'Vercel'],
+      image: new URL('../img/yemello-couverture.jpg', import.meta.url).toString(),
+      link: 'https://yemello.io',
       github: '#',
       features: [
-        'Création d\'une boutique digitale complète et scalable',
-        'Génération d\'avatars IA personnalisés',
-        'Création automatisée de scripts marketing vidéo',
-        'Génération de voix IA pour vos avatars',
-        'Production vidéo automatisée avec avatars générés',
-        'Montage vidéo automatisé et publication en un clic'
+        'Instagram, Facebook, YouTube et TikTok réunis au même endroit',
+        'Réponses générées par IA dans le style du créateur',
+        'Classement automatique des commentaires par intention',
+        'File de validation pour les commentaires sensibles',
+        'Règles personnalisées par catégorie et auto-like',
+        'Abonnements mensuels et annuels avec Stripe'
       ]
     },
     {
@@ -75,6 +77,26 @@ const Projects = () => {
       ]
     },
     {
+      id: 1,
+      title: 'Digital Creator',
+      category: 'Full-Stack',
+      description: 'Plateforme SaaS d\'automatisation marketing: création d\'avatars IA, création de produits digitaux et de vidéos de vente.',
+      longDescription:
+        'Digital Creator est une plateforme SaaS complète dédiée à l\'automatisation marketing pour les infopreneurs et entrepreneurs. Elle permet de créer des produits digitaux, générer des avatars IA personnalisés, créer automatiquement des scripts marketing, ajouter des voix IA réalistes à vos avatars, produire des vidéos de vente professionnelles, et monter automatiquement le contenu généré. Intégration Stripe pour la monétisation, FirstPromoter pour les programmes d\'affiliation, et API HeyGen pour la génération d\'avatars. Solution clé-en-main pour automatiser la vente de produits digitaux via vidéos.',
+      tags: ['Next.js', 'TypeScript', 'Node.js', 'PostgreSQL', 'Prisma', 'Stripe', 'FirstPromoter'],
+      image: new URL('../img/digitalCreator_couverture.png', import.meta.url).toString(),
+      link: 'https://www.digitalcreator.app',
+      github: '#',
+      features: [
+        'Création d\'une boutique digitale complète et scalable',
+        'Génération d\'avatars IA personnalisés',
+        'Création automatisée de scripts marketing vidéo',
+        'Génération de voix IA pour vos avatars',
+        'Production vidéo automatisée avec avatars générés',
+        'Montage vidéo automatisé et publication en un clic'
+      ]
+    },
+    {
       id: 9,
       title: 'erxxwoxobxrsw, boutique e‑commerce immersive',
       category: 'E‑commerce / Shopify',
@@ -96,6 +118,69 @@ const Projects = () => {
         'Optimisation responsive mobile/tablette + Lighthouse (perf, accessibilité 100, SEO)',
         'SEO technique : titres sémantiques, meta, données structurées JSON‑LD, Open Graph',
         'Direction artistique « Visual Novel » VHS/horreur préservée à l’identique'
+      ]
+    },
+    {
+      id: 12,
+      title: 'StopImpayes, recouvrement de créances en ligne',
+      category: 'Back-end / SaaS',
+      description: 'Plateforme de recouvrement de créances pour RECOVIA : reprise du back-end pour transformer un prototype Bolt.new en application complète et fonctionnelle.',
+      longDescription:
+        'StopImpayes est la plateforme en ligne du cabinet de recouvrement RECOVIA. Les entreprises et les professionnels y déposent leurs factures impayées en quelques minutes, puis suivent l\'avancement de chaque dossier depuis leur espace client. ' +
+        'Ma mission a porté sur le back-end : partir d\'un prototype généré avec Bolt.new et en faire une vraie application, fonctionnelle de bout en bout. Comptes clients, dépôt des dossiers et des pièces justificatives, suivi des paiements, e-mails automatiques et espace d\'administration pour l\'équipe. ' +
+        'Le design d\'origine a été conservé. Résultat : une application en ligne, utilisable au quotidien par le cabinet et ses clients.',
+      tags: ['Next.js', 'TypeScript', 'Supabase', 'PostgreSQL', 'Resend', 'Netlify'],
+      image: new URL('../img/stopimpayes-couverture.jpg', import.meta.url).toString(),
+      link: 'https://stopimpayes.app/',
+      github: '#',
+      features: [
+        'Passage d\'un prototype Bolt.new à une application en production',
+        'Dépôt de dossiers en ligne avec pièces justificatives',
+        'Espace client avec suivi de l\'avancement des dossiers',
+        'Espace d\'administration : dossiers, statuts et paiements',
+        'E-mails automatiques aux étapes clés du dossier',
+        'Export CSV des dossiers pour le cabinet'
+      ]
+    },
+    {
+      id: 8,
+      title: 'League Of Perpignan',
+      category: 'Discord Bot / Backend',
+      description: 'Bot Discord de gestion de recrutement esport : tournois, équipes, dashboard temps réel et système de tickets intégré.',
+      longDescription:
+        'League Of Perpignan est un bot Discord complet pour la gestion de tournois et du recrutement esport. Il permet aux organisateurs de créer des tournois avec limite de slots, aux capitaines de poster des annonces "Cherche Joueurs" et aux joueurs individuels de poster des annonces "Cherche Équipe". ' +
+        'Le bot automatise l\'ensemble du workflow : candidatures, acceptation/refus avec notifications DM, renommage automatique des membres avec préfixe d\'équipe, création de canaux privés par équipe, et attribution du rôle "Compétiteur". ' +
+        'Un dashboard mis à jour en temps réel affiche la progression des équipes et les places disponibles. Le système inclut également des logs d\'audit configurables, des panels de self-rôle, un builder d\'embeds, un système de tickets et des salons vocaux temporaires. Déployé sur Railway avec SQLite pour la persistance des données.',
+      tags: ['Node.js', 'Discord.js v14', 'SQLite', 'Railway', 'JavaScript'],
+      image: new URL('../img/lop_couv_portfolio.png', import.meta.url).toString(),
+      link: 'https://discord.gg/T7ujE3uSMY',
+      github: '#',
+      features: [
+        'Gestion de tournois avec slots configurables et boutons interactifs',
+        'Double système de recrutement : "Cherche Joueurs" (capitaine) et "Cherche Équipe" (solo)',
+        'Dashboard temps réel mis à jour automatiquement (équipes, slots, joueurs libres)',
+        'Canaux privés par équipe créés automatiquement avec notifications join/leave',
+        'Flux de candidature atomique : application → acceptation/refus → rôles et pseudos auto',
+        'Système de tickets avec questions personnalisées et transcription automatique',
+        'Salons vocaux temporaires, self-rôle panels, builder d\'embeds et audit logs'
+      ]
+    },
+    {
+      id: 7,
+      title: 'Shiloh Technologies',
+      category: 'Full-Stack / 3D Web',
+      description: 'Site web immersif pour Shiloh Technologies, cabinet indépendant de conseil en sécurisation des décisions financières critiques.',
+      longDescription: 'Plateforme web développée pour Shiloh Technologies, un cabinet indépendant dédié à la sécurisation des décisions financières critiques et à l\'analyse de risques. Le site, conçu avec Next.js et React Three Fiber, offre une expérience utilisateur premium grâce à un globe terrestre 3D interactif (react-globe.gl) conçu pour illustrer leur approche. L\'intégration complète avec Stripe assure une gestion sécurisée des services. Le design global reflète le positionnement haut de gamme du cabinet, alliant rigueur institutionnelle et modernité technologique.',
+      tags: ['Next.js', 'React', 'Three.js', 'Stripe', 'Tailwind CSS'],
+      image: new URL('../img/shiloh_couverture.png', import.meta.url).toString(),
+      link: 'https://www.shiloh-technologies.com/',
+      github: '#',
+      features: [
+        'Présentation haut de gamme des services de conseil en investissement',
+        'Expérience utilisateur immersive avec globe interactif 3D (Three.js)',
+        'Système de paiement sécurisé via Stripe',
+        'Architecture performante avec Next.js',
+        'Design premium et responsive pour cibler une clientèle de dirigeants'
       ]
     },
     {
@@ -143,47 +228,6 @@ const Projects = () => {
         'Persistance locale (thème, layout, éléments) et Command Palette',
         'Contrast Checker (WCAG) avec correction auto',
         'Story Mode: timeline et lecture auto'
-      ]
-    },
-    {
-      id: 8,
-      title: 'League Of Perpignan',
-      category: 'Discord Bot / Backend',
-      description: 'Bot Discord de gestion de recrutement esport : tournois, équipes, dashboard temps réel et système de tickets intégré.',
-      longDescription:
-        'League Of Perpignan est un bot Discord complet pour la gestion de tournois et du recrutement esport. Il permet aux organisateurs de créer des tournois avec limite de slots, aux capitaines de poster des annonces "Cherche Joueurs" et aux joueurs individuels de poster des annonces "Cherche Équipe". ' +
-        'Le bot automatise l\'ensemble du workflow : candidatures, acceptation/refus avec notifications DM, renommage automatique des membres avec préfixe d\'équipe, création de canaux privés par équipe, et attribution du rôle "Compétiteur". ' +
-        'Un dashboard mis à jour en temps réel affiche la progression des équipes et les places disponibles. Le système inclut également des logs d\'audit configurables, des panels de self-rôle, un builder d\'embeds, un système de tickets et des salons vocaux temporaires. Déployé sur Railway avec SQLite pour la persistance des données.',
-      tags: ['Node.js', 'Discord.js v14', 'SQLite', 'Railway', 'JavaScript'],
-      image: new URL('../img/lop_couv_portfolio.png', import.meta.url).toString(),
-      link: 'https://discord.gg/T7ujE3uSMY',
-      github: '#',
-      features: [
-        'Gestion de tournois avec slots configurables et boutons interactifs',
-        'Double système de recrutement : "Cherche Joueurs" (capitaine) et "Cherche Équipe" (solo)',
-        'Dashboard temps réel mis à jour automatiquement (équipes, slots, joueurs libres)',
-        'Canaux privés par équipe créés automatiquement avec notifications join/leave',
-        'Flux de candidature atomique : application → acceptation/refus → rôles et pseudos auto',
-        'Système de tickets avec questions personnalisées et transcription automatique',
-        'Salons vocaux temporaires, self-rôle panels, builder d\'embeds et audit logs'
-      ]
-    },
-    {
-      id: 7,
-      title: 'Shiloh Technologies',
-      category: 'Full-Stack / 3D Web',
-      description: 'Site web immersif pour Shiloh Technologies, cabinet indépendant de conseil en sécurisation des décisions financières critiques.',
-      longDescription: 'Plateforme web développée pour Shiloh Technologies, un cabinet indépendant dédié à la sécurisation des décisions financières critiques et à l\'analyse de risques. Le site, conçu avec Next.js et React Three Fiber, offre une expérience utilisateur premium grâce à un globe terrestre 3D interactif (react-globe.gl) conçu pour illustrer leur approche. L\'intégration complète avec Stripe assure une gestion sécurisée des services. Le design global reflète le positionnement haut de gamme du cabinet, alliant rigueur institutionnelle et modernité technologique.',
-      tags: ['Next.js', 'React', 'Three.js', 'Stripe', 'Tailwind CSS'],
-      image: new URL('../img/shiloh_couverture.png', import.meta.url).toString(),
-      link: 'https://www.shiloh-technologies.com/',
-      github: '#',
-      features: [
-        'Présentation haut de gamme des services de conseil en investissement',
-        'Expérience utilisateur immersive avec globe interactif 3D (Three.js)',
-        'Système de paiement sécurisé via Stripe',
-        'Architecture performante avec Next.js',
-        'Design premium et responsive pour cibler une clientèle de dirigeants'
       ]
     },
     {
